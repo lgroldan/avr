@@ -1,7 +1,7 @@
 defmodule AVR.MixProject do
   use Mix.Project
 
-  @version "0.1.3"
+  @version "0.1.4"
 
   def project do
     [
@@ -13,7 +13,7 @@ defmodule AVR.MixProject do
       description: description(),
       docs: docs(),
       package: package(),
-      source_url: "https://github.com/luisgabrielroldan/avr",
+      source_url: "https://github.com/lgroldan/avr",
       dialyzer: [
         flags: [:error_handling, :race_conditions, :underspecs]
       ]
@@ -39,9 +39,9 @@ defmodule AVR.MixProject do
       maintainers: [
         "Gabriel Roldan"
       ],
-      licenses: ["Apache License 2.0"],
+      licenses: ["Apache-2.0"],
       links: %{
-        "GitHub" => "https://github.com/luisgabrielroldan/avr"
+        "GitHub" => "https://github.com/lgroldan/avr"
       }
     }
   end
@@ -50,7 +50,7 @@ defmodule AVR.MixProject do
     [
       main: "readme",
       source_ref: "v#{@version}",
-      source_url: "https://github.com/luisgabrielroldan/avr",
+      source_url: "https://github.com/lgroldan/avr",
       extras: [
         "README.md"
       ]
